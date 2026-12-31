@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.rakibhosen62271_afk.twa",
+    "sha256_cert_fingerprints": ["7D:28:F7:3C:F7:41:85:1F:90:ED:34:41:0C:6F:23:0C:72:55:E8:B3:1C:AC:4E:BA:98:54:26:2C:BB:2A:86:B9"]
+  }
+}]
